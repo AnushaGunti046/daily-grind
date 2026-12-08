@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login clone</title>
+    <style>
+        form button{
+            background-color:rgb(72, 72, 199);
+            border-radius:10px;
+            color:white;
+             transition:0.3s ease;
+
+        }
+        form button:hover{
+            cursor:pointer;
+            color:rgb(0, 0, 255);
+            background-color:rgb(255, 255, 255);
+            border:1px solid black;
+        }
+        form{
+            display:flex;
+            flex-direction: column;
+            gap:10px;
+            align-items:start;
+            justify-content:start;
+            width:350px;
+            padding:20px;
+        }
+        form input,form button{
+            height:25px;
+            border:none;
+            background-color:rgb(178, 190, 181);
+        }
+        form{
+            border:1px solid rgb(196, 148, 148);
+            box-shadow:0 4px 12px rgb(210, 202, 202);
+            border-radius:10px;
+            align-items:stretch;
+        }
+        form button{
+            background-color:rgb(76, 76, 159);
+        }
+        body{
+            min-height:100vh;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            margin:0;
+        }
+    </style>
+</head>
+<body>
+    <form>
+    <h1>Login to your Account</h1>
+    Email
+    <input type="email" placeholder="Enter Your Email" autofocus>
+    Password
+    <input type="password" placeholder="Enter Password">
+    <button type="submit">Sign in</button>
+    </form>
+</body>
+</html>
