@@ -4,8 +4,31 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CSS Grid Model</title>
+    <style>
+        .cards{
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:20px;
+            background-color:yellow;
+        }
+        .cards div{
+            border:1px solid blue;
+            background:green;
+            height:100px;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+        }
+    </style>
 </head>
 <body>
-    <h1></h1>
+    <div class="cards">
+        <div>Anu</div>
+        <div>Anu</div>
+        <div>Anu</div>
+        <div>Anu</div>
+        <div>Anu</div>
+        <div>Anu</div>
+    </div>
 </body>
 </html>
