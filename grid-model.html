@@ -7,28 +7,31 @@
     <style>
         .cards{
             display:grid;
-            grid-template-columns:1fr 1fr;
+           grid-template-rows: repeat(6,150px);
             gap:20px;
-            background-color:yellow;
+            background-color:#f5f5f5;
+            grid-template-columns: repeat(3, 1fr);
         }
         .cards div{
-            border:1px solid blue;
-            background:green;
-            height:100px;
-            display:flex;
-            align-items:center;
-            justify-content:center;
-        }
+    background:rgb(255, 0, 0);
+    border:1px solid #e5e7eb;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    position:relative;
+}
     </style>
 </head>
 <body>
     <div class="cards">
-        <div>Anu</div>
-        <div>Anu</div>
-        <div>Anu</div>
-        <div>Anu</div>
-        <div>Anu</div>
-        <div>Anu</div>
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
     </div>
 </body>
 </html>
