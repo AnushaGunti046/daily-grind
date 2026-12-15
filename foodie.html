@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodie Hyd</title>
+    <style>
+        *{
+            margin:0;
+        }
+        .nav-bar{
+            padding:0 20px 0 20px;
+        }
+        body{
+             background-color:rgb(248, 229, 229);
+        }
+        .nav-bar{
+            display:flex;
+            align-items:center;
+            justify-content:space-between;
+            height:72px;
+        }
+        .nav-right{
+            display:flex;
+            gap:20px;
+        }
+        .nav-right div a{
+            text-decoration:none;
+            color:black;
+        }
+        .nav-left{
+            font-weight:900;
+            font-size: larger;
+        }
+        .search-bar{
+            background-color:rgb(255, 49, 3);
+            padding:30px 70% 30px 30px;
+        }
+        .search-bar input,.search-bar button{
+            border-radius:5px;
+            border-style:none;
+            padding:10px;
+        }
+        .search-bar button{
+            background-color: black;
+            color:white;
+        }
+         .search-bar input{
+        width:75%;
+         }
+         .content{
+            padding:20px;
+         }
+        .buttons button{
+            border:1px solid red;
+            padding:10px;
+            border-radius:20px;
+            background-color:white;
+            font-weight:600;
+            margin:10px 10px 10px 0;
+
+        }
+        .items{
+            display:grid;
+            grid-template-columns:repeat(3,1fr);
+            gap:20px;
+            margin-top:10px;
+        }
+        .items>div{
+            height:200px;
+            background-color:rgb(255, 255, 255);
+            border-radius:15px;
+            overflow: hidden;
+        }
+        .banner{
+            height:50%;
+            color:white;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            font-size:50px;
+            background-color:yellow;
+            font-family:sans-serif;
+            font-weight:600;
+        }
+        .details{
+            font-size:15px;
+            font-weight:700;
+            font-family:sans-serif;
+            padding-left:10px;
+        }
+        .biryani .banner{
+            background-color:brown;
+        }
+        .dosa .banner{
+            background-color: rgb(0, 151, 76);
+        }
+        .pizza .banner{
+            background-color:rgb(210, 5, 139);
+        }
+        .noodle .banner{
+            background-color: rgb(64, 64, 190);
+        }
+        .sweet-tooth .banner{
+            background-color:rgb(255, 183, 0);
+        }
+        .bowl .banner{
+            background-color:rgb(106, 0, 255);
+        }
+        </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-bar">
+            <div class="nav-left">Foodie Hyd</div>
+            <div class="nav-right">
+                <div><a href="#">offers</a></div>
+                <div><a href="#">Help</a></div>
+                <div><a href="#">Sign in</a></div>
+                <div><a href="#">cart</a></div>
+            </div>
+        </div>
+    </nav>
+    <div class="search-bar"><h1>Hungry?? Order Food across Hyderabad</h1>
+    <p>Biryani,Dosa,Pizza and more, delivered fast</p>
+    <input type="search" placeholder="search for a restaurent or dish">
+    <button>Search</button>
+    </div> 
+    <div class="content">
+        <h4>What's on your mind?</h4>
+        <div class="buttons">
+            <button>Biryani</button>
+            <button>Dosa</button>
+            <button>Pizza</button>
+            <button>Chinese</button>
+            <button>Desserts</button>
+        </div>
+        <h4>Top Restaurents near you</h4>
+        <div class="items">
+        <div class="biryani">
+                    <div class="banner">B</div>
+            <div class="details">Biryani House</div>
+            <p style="padding-left:10px;">Biryani Hyderabadi 30 mins</p>
+        </div>
+        <div class="dosa">
+                    <div class="banner">D</div>
+<div class="details">Dosa Corner</div>
+</div>
+        <div class="pizza">
+                    <div class="banner">P</div>
+<div class="details">Pizza Point</div>
+</div>
+        <div class="noodle">
+                    <div class="banner">N</div>
+
+        <div class="details">Noodle Box</div>
+        </div>
+        <div class="sweet-tooth">
+                    <div class="banner">S</div>
+
+            <div class="details">Sweet Tooth</div>
+            </div>
+        <div class="bowl">
+                    <div class="banner">H</div>
+
+            <div class="details">Healthy Bowl</div>
+            </div>
+        </div>
+        </div>
+        </body>
+</html>
